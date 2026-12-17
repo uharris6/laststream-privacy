@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LastStream</title>
+  <style>
+    :root {
+      --bg: #0e1217;
+      --surface: #161c24;
+      --border: #252f3d;
+      --text: #eef2f6;
+      --muted: #9aa7b8;
+      --accent: #ff6b4a;
+      --link: #ff8569;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --surface: #ffffff;
+        --border: #d8dee4;
+        --text: #1c2430;
+        --muted: #576374;
+        --accent: #d94c2c;
+        --link: #c93f20;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 7px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    strong { color: var(--text); }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="meta" id="page-meta">LastStream (com.uharris.laststream) &middot; Effective Date: December 2026</p>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">Espa&ntilde;ol</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div id="content-en">
+      <section>
+        <h2>1. Overview</h2>
+        <p>LastStream helps you track upcoming movie and TV series arrivals and titles leaving major streaming platforms. Your privacy matters to us. LastStream does <strong>not</strong> require you to create an account, sign in, or provide personal details such as your name or email address to use the app.</p>
+      </section>
+
+      <section>
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>The following preferences are stored strictly on your device and are never uploaded to our servers:</p>
+        <ul>
+          <li>Selected country/region and active streaming services.</li>
+          <li>Your personal Watchlist ("My List") and saved reminder toggles.</li>
+          <li>Your preferred notification lead time.</li>
+          <li>Cached catalog data for fast offline browsing.</li>
+        </ul>
+        <p>Uninstalling the app or clearing app storage permanently deletes all locally stored data.</p>
+      </section>
+
+      <section>
+        <h2>3. Local Notifications</h2>
+        <p>When you set a reminder for a movie or series, LastStream schedules a local notification directly on your device. We do not collect push notification tokens or send remote marketing notifications.</p>
+      </section>
+
+      <section>
+        <h2>4. Third-Party Services &amp; Diagnostics</h2>
+        <p>To keep LastStream reliable and free to use, the app integrates the following third-party services, each governed by its own privacy policy:</p>
+        <ul>
+          <li><strong>Google AdMob (Advertising):</strong> On the Free plan, LastStream displays banner ads via Google AdMob. AdMob may collect device identifiers (such as the Advertising ID), approximate location, IP address, and ad interaction data to serve and measure ads. You can manage or opt out of personalized advertising in your device's system privacy settings. Learn more in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+          <li><strong>Firebase Crashlytics (Crash Diagnostics):</strong> Collects crash logs, stack traces, device model, operating system version, and app state at the time of a crash so we can identify and fix stability issues.</li>
+          <li><strong>Firebase Analytics (App Reliability):</strong> Collects aggregated, anonymized technical metrics (such as crash-free sessions and app version usage) to help improve performance and stability. Learn more about <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>.</li>
+          <li><strong>Supabase (Public Catalog Sync):</strong> Used strictly as a read-only database to fetch regional streaming release and expiration calendars. No personal user data is transmitted to Supabase.</li>
+          <li><strong>The Movie Database (TMDB):</strong> Title artwork and metadata are loaded from TMDB image servers. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy</h2>
+        <p>LastStream is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children.</p>
+      </section>
+
+      <section>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy as LastStream evolves (for example, when introducing new features). Any updates will be published on this page with a revised effective date.</p>
+      </section>
+
+      <section>
+        <h2>7. Contact</h2>
+        <p>If you have questions or requests regarding this Privacy Policy, you can contact the developer via the project's support page at <a href="https://github.com/uharris6/laststream-privacy/issues" target="_blank" rel="noopener">github.com/uharris6/laststream-privacy</a>.</p>
+      </section>
+    </div>
+
+    <!-- ESPAÑOL -->
+    <div id="content-es" class="hidden">
+      <section>
+        <h2>1. Resumen</h2>
+        <p>LastStream te ayuda a seguir los pr&oacute;ximos estrenos y los t&iacute;tulos que abandonan las principales plataformas de streaming. Tu privacidad es importante para nosotros. LastStream <strong>no</strong> requiere crear una cuenta, iniciar sesi&oacute;n ni proporcionar datos personales como tu nombre o correo electr&oacute;nico para utilizar la aplicaci&oacute;n.</p>
+      </section>
+
+      <section>
+        <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+        <p>Las siguientes preferencias se guardan exclusivamente en tu dispositivo y nunca se env&iacute;an a nuestros servidores:</p>
+        <ul>
+          <li>Tu pa&iacute;s/regi&oacute;n seleccionado y tus plataformas de streaming activas.</li>
+          <li>Tu lista personal ("Mi Lista") y los recordatorios activados.</li>
+          <li>La antelaci&oacute;n preferida para los avisos.</li>
+          <li>Cach&eacute; local del cat&aacute;logo para navegar r&aacute;pidamente incluso sin conexi&oacute;n.</li>
+        </ul>
+        <p>Desinstalar la aplicaci&oacute;n o borrar sus datos elimina de forma permanente toda esta informaci&oacute;n local.</p>
+      </section>
+
+      <section>
+        <h2>3. Notificaciones locales</h2>
+        <p>Cuando activas un recordatorio para una pel&iacute;cula o serie, LastStream programa una notificaci&oacute;n local directamente en tu dispositivo. No recopilamos tokens push ni enviamos notificaciones promocionales remotas.</p>
+      </section>
+
+      <section>
+        <h2>4. Servicios de terceros y diagn&oacute;stico</h2>
+        <p>Para mantener LastStream estable y gratuita, la aplicaci&oacute;n integra los siguientes servicios de terceros, regidos por sus respectivas pol&iacute;ticas de privacidad:</p>
+        <ul>
+          <li><strong>Google AdMob (Publicidad):</strong> En el plan gratuito, LastStream muestra banners publicitarios mediante Google AdMob. AdMob puede recopilar identificadores del dispositivo (como el ID de publicidad), ubicaci&oacute;n aproximada, direcci&oacute;n IP e interacciones con anuncios para mostrar y medir la publicidad. Puedes desactivar los anuncios personalizados en los ajustes de privacidad de tu dispositivo. M&aacute;s informaci&oacute;n en la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Pol&iacute;tica de privacidad de Google</a>.</li>
+          <li><strong>Firebase Crashlytics (Diagn&oacute;stico de fallos):</strong> Recopila informes de cierre inesperado, trazas de error, modelo de dispositivo, versi&oacute;n del sistema operativo y estado de la app en el momento del fallo para poder corregir errores.</li>
+          <li><strong>Firebase Analytics (Estabilidad de la app):</strong> Recopila m&eacute;tricas t&eacute;cnicas agregadas y anonimizadas (como sesiones sin fallos y uso por versi&oacute;n) para mejorar el rendimiento. M&aacute;s informaci&oacute;n en <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacidad y seguridad de Firebase</a>.</li>
+          <li><strong>Supabase (Sincronizaci&oacute;n de cat&aacute;logo p&uacute;blico):</strong> Se utiliza &uacute;nicamente en modo de solo lectura para descargar el calendario regional de estrenos y salidas. No se env&iacute;a ning&uacute;n dato personal del usuario a Supabase.</li>
+          <li><strong>The Movie Database (TMDB):</strong> Las im&aacute;genes y metadatos de pel&iacute;culas y series proceden de TMDB. Este producto utiliza la API de TMDB pero no est&aacute; respaldado ni certificado por TMDB.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Privacidad de menores</h2>
+        <p>LastStream no est&aacute; dirigida a menores de 13 a&ntilde;os (o la edad m&iacute;nima de consentimiento digital aplicable en tu pa&iacute;s) y no recopilamos conscientemente informaci&oacute;n personal de menores.</p>
+      </section>
+
+      <section>
+        <h2>6. Cambios en esta pol&iacute;tica</h2>
+        <p>Podemos actualizar esta Pol&iacute;tica de privacidad a medida que LastStream evolucione. Cualquier cambio se publicar&aacute; en esta p&aacute;gina con una nueva fecha de vigencia.</p>
+      </section>
+
+      <section>
+        <h2>7. Contacto</h2>
+        <p>Si tienes preguntas o solicitudes sobre esta Pol&iacute;tica de privacidad, puedes contactar con el desarrollador a trav&eacute;s de <a href="https://github.com/uharris6/laststream-privacy/issues" target="_blank" rel="noopener">github.com/uharris6/laststream-privacy</a>.</p>
+      </section>
+    </div>
+
+    <footer>
+      <p>LastStream &middot; Streaming names and trademarks belong to their respective owners.</p>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isEs = lang === 'es';
+      document.documentElement.lang = lang;
+      document.getElementById('content-en').classList.toggle('hidden', isEs);
+      document.getElementById('content-es').classList.toggle('hidden', !isEs);
+      document.getElementById('btn-en').classList.toggle('active', !isEs);
+      document.getElementById('btn-es').classList.toggle('active', isEs);
+      document.getElementById('page-title').textContent = isEs ? 'Política de Privacidad' : 'Privacy Policy';
+      document.getElementById('page-meta').textContent = isEs
+        ? 'LastStream (com.uharris.laststream) · Fecha de vigencia: Diciembre 2026'
+        : 'LastStream (com.uharris.laststream) · Effective Date: December 2026';
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('es')) {
+      setLang('es');
+    }
+  </script>
+</body>
+</html>
